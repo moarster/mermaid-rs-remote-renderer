@@ -670,9 +670,9 @@ dependencies = [
 
 [[package]]
 name = "mermaid-rs-renderer"
-version = "0.2.2"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b808a8c109e16ba5de1c829bd9326aea0a72c176174ddb681284f56579d892ac"
+checksum = "9fa635d9f0aba57f8d4d0b62652494a2db467e4e3d17e23b2637ec5a35b5bf68"
 dependencies = [
  "anyhow",
  "fontdb",

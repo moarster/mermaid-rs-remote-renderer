@@ -7,7 +7,7 @@ license = "MIT"
 readme = "README.md"
 
 [dependencies]
-mermaid-rs-renderer = { version = "0.2", default-features = false }  # skip CLI/PNG features
+mermaid-rs-renderer = { version = "0.3", default-features = false }  # skip CLI/PNG features
 
 # Async runtime
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "net", "time", "sync"] }
